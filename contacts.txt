@@ -1,0 +1,3 @@
+sC:\Users\USER\AppData\Local\Python\pythoncore-3.11-64\python.exe "c:\Users\USER\Desktop\ai engineering 2\lesson21.py" - shehbaz 
+shehbaz - 031223489 
+ali - 0987654321 
